@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas - Aula 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Minhas Tarefas</h1>
+
+        <form id="taskForm">
+            <input type="text" id="taskInput" placeholder="Nova tarefa" required>
+            <button type="submit">Adicionar Tarefa</button>
+        </form>
+
+        <div id="filters">
+            <button data-filter="all" class="active">Todos</button>
+            <button data-filter="pending">Pendentes</button>
+            <button data-filter="completed">Concluídas</button>
+        </div>
+
+        <ul id="taskList">
+            </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
